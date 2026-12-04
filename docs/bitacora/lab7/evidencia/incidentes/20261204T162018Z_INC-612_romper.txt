@@ -1,0 +1,7 @@
+== EVIDENCIA alumno=E019 hora=2026-12-04T16:20:18Z origen=t6/INC-612_romper
+== EVIDENCIA contenedor=7b927374e15a dbid=1509902213 arranque=2026-12-04T15:23:38 scn=6479151
+== INC-612 · romper · alumno E019 · semilla 19
+
+Session altered.
+
+Roto: «¿Olvidaste tu contraseña?» ya no responde como ayer.

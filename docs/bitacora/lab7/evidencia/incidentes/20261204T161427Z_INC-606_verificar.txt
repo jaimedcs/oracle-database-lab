@@ -1,0 +1,7 @@
+== EVIDENCIA alumno=E019 hora=2026-12-04T16:14:27Z origen=t6/INC-606_verificar
+== EVIDENCIA contenedor=7b927374e15a dbid=1509902213 arranque=2026-12-04T15:23:38 scn=6478758
+== INC-606 · verificar · alumno E019 · semilla 19
+OK    Incidente INC-606 roto para E019 (semilla 19) el 2026-12-04 16:13 · modo de rotura INVISIBLE
+OK    IX_T6_PED_CP: VALID y VISIBLE
+OK    La V2 de la aplicación vuelve a usar IX_T6_PED_CP
+OK    Lecturas por búsqueda: 101

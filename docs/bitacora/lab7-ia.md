@@ -117,3 +117,34 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace:** Los scripts comparan los planes de ejecución anteriores y posteriores, recuperan desde AWR el plan eficiente, crean una línea base SPM y comprueban que Oracle la utiliza.
 - **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T160916Z_C18_validar.txt
 
+
+## Entrada 12 — Incidente INC-606: Índice invisible
+
+- **Herramienta:** ChatGPT.
+- **Prompt:** Ayúdame a diagnosticar una regresión de rendimiento en búsquedas por código postal en Oracle y a comprobar si el problema está relacionado con la visibilidad de un índice.
+- **Código recibido:** Comandos `incidente INC-606 romper`, `pistas` y `verificar`, `t6 indices PEDIDO` y SQL `ALTER INDEX T6.IX_T6_PED_CP VISIBLE`.
+- **Dónde lo usé:** Parte G, incidente INC-606.
+- **Propósito:** Identificar la causa de la lentitud y aplicar una corrección sin reconstruir el índice.
+- **Qué hace:** Consulta el estado de los índices y restaura la visibilidad del índice de código postal. Las lecturas por búsqueda bajaron de 5310 a 101.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/incidentes/20261204T161427Z_INC-606_verificar.txt
+
+## Entrada 13 — Incidente INC-610: Parámetro del optimizador
+
+- **Herramienta:** ChatGPT.
+- **Prompt:** Explícame cómo detectar un parámetro del optimizador modificado en una PDB de Oracle y restaurar su valor por defecto sin dejar cambios persistentes en el SPFILE.
+- **Código recibido:** Comandos para consultar V$SYSTEM_PARAMETER y SQL `ALTER SYSTEM RESET optimizer_index_cost_adj SCOPE=BOTH`.
+- **Dónde lo usé:** Parte G, incidente INC-610.
+- **Propósito:** Resolver un cambio generalizado de planes de ejecución causado por una configuración incorrecta.
+- **Qué hace:** Comprueba que optimizer_index_cost_adj estaba en 2300 y elimina su modificación en FREEPDB1 para recuperar el valor por defecto 100. La verificación confirmó que el parámetro no permanecía guardado en el SPFILE y que la aplicación volvió a utilizar el índice.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/incidentes/20261204T161952Z_INC-610_verificar.txt
+
+## Entrada 14 — Incidente INC-612: Índice basado en función
+
+- **Herramienta:** ChatGPT.
+- **Prompt:** Ayúdame a diagnosticar una búsqueda lenta mediante UPPER(email) en Oracle y a crear un índice basado en función para reducir las lecturas lógicas.
+- **Código recibido:** Comandos de diagnóstico y SQL `CREATE INDEX t6.ix_t6_cli_upper_email ON t6.cliente (UPPER(email))`.
+- **Dónde lo usé:** Parte G, incidente INC-612.
+- **Propósito:** Conseguir que Oracle utilice un índice en la búsqueda de clientes por correo electrónico sin distinguir mayúsculas y minúsculas.
+- **Qué hace:** Crea un índice basado en la expresión UPPER(email). La validación confirma que se utiliza el índice y que las lecturas bajaron de 1426 a 110.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/incidentes/20261204T162120Z_INC-612_verificar.txt
+
