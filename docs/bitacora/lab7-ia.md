@@ -148,3 +148,4 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace:** Crea un índice basado en la expresión UPPER(email). La validación confirma que se utiliza el índice y que las lecturas bajaron de 1426 a 110.
 - **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/incidentes/20261204T162120Z_INC-612_verificar.txt
 
+
