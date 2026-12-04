@@ -96,3 +96,24 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace:** Los scripts crean y prueban un índice invisible, lo publican y miden su utilización. Las lecturas bajaron de 5265 a 118 y el índice quedó VISIBLE y VALID.
 - **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T155041Z_C14_validar.txt
 
+
+## Entrada 10 — Caso C17: Diagnóstico de rendimiento
+
+- **Herramienta:** ChatGPT.
+- **Prompt:** Ayúdame a ejecutar y analizar el incidente INC-604, identificar la causa de la lentitud mediante AWR, ASH y ADDM, y comprobar la mejora. Explica también cómo recuperar una línea base histórica desde AWR.
+- **Código recibido:** Comandos para ejecutar las seis fases de C17 y consultas SQL para recuperar desde AWR la línea base ANTES que faltaba.
+- **Dónde lo usé:** Parte F, caso C17.
+- **Propósito:** Diagnosticar el problema, contrastar las mediciones anteriores y posteriores y completar la validación del caso.
+- **Qué hace:** Los scripts registran instantáneas AWR, analizan la actividad y el plan de ejecución y prueban la versión optimizada. La consulta adicional recuperó los datos históricos de la versión anterior desde AWR. La validación final confirmó cinco comprobaciones OK, con una latencia p95 de 0,41 ms frente a 131,4 ms.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T160559Z_C17_validar.txt
+
+## Entrada 11 — Caso C18: SQL Plan Management
+
+- **Herramienta:** ChatGPT.
+- **Prompt:** Explícame cómo recuperar un plan de ejecución eficiente desde AWR mediante SQL Plan Management y comprobar que la aplicación utiliza la línea base aceptada.
+- **Código recibido:** Comandos de las seis fases del caso C18 del kit del profesor.
+- **Dónde lo usé:** Parte F, caso C18.
+- **Propósito:** Comprender cómo proteger un plan de ejecución probado cuando cambian las estadísticas.
+- **Qué hace:** Los scripts comparan los planes de ejecución anteriores y posteriores, recuperan desde AWR el plan eficiente, crean una línea base SPM y comprueban que Oracle la utiliza.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T160916Z_C18_validar.txt
+
