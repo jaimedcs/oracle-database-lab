@@ -23,3 +23,24 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace:** Los scripts generan cargas con distinto número de sesiones, miden el rendimiento, diagnostican las esperas por CPU y verifican la mejora al limitar el pool a dos sesiones.
 - **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T153728Z_C01_validar.txt
 
+
+## Entrada 3 — Caso C03: Hard parse y variables de enlace
+
+- **Herramienta:** ChatGPT (OpenAI).
+- **Prompt:** Ayúdame a ejecutar y analizar el caso C03 de Oracle, comparando consultas con literales, variables de enlace y CURSOR_SHARING=FORCE, e interpretando los hard parses y tiempos de ejecución.
+- **Código recibido:** Comandos `caso C03 provocar`, `caso C03 entender`, `caso C03 diagnosticar`, `caso C03 solucionar`, `caso C03 validar` y `caso C03 observar`.
+- **Dónde lo usé:** Parte C, caso C03.
+- **Propósito:** Ejecutar correctamente los scripts del profesor y comprobar qué alternativa reduce el coste del análisis SQL.
+- **Qué hace:** Los scripts ejecutan 5.000 consultas y comparan los análisis completos, el tiempo de respuesta y la reutilización de cursores. Con variables BIND se redujeron los hard parses de 5.075 a 28 y el tiempo de 4.430 a 260 ms.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T154246Z_C03_validar.txt
+
+## Entrada 4 — Caso C04: Optimización de ordenaciones
+
+- **Herramienta:** ChatGPT (OpenAI).
+- **Prompt:** Explícame cómo ejecutar el caso C04 de Oracle y analizar un informe que realiza ordenaciones en TEMP, identificando las restricciones de memoria y comprobando la mejora obtenida con un TOP-N.
+- **Código recibido:** Comandos `caso C04 provocar`, `caso C04 entender`, `caso C04 diagnosticar`, `caso C04 solucionar`, `caso C04 validar` y `caso C04 observar`.
+- **Dónde lo usé:** Parte C, caso C04.
+- **Propósito:** Comprender el uso de memoria PGA y TEMP, localizar la configuración que perjudicaba al informe y comprobar la mejora.
+- **Qué hace:** Los scripts generan un informe con ordenación, identifican el disparador que impone WORKAREA_SIZE_POLICY=MANUAL, aplican la solución y verifican el resultado. El tiempo bajó de 2.770 a 140 ms y las escrituras en TEMP de 5.456 bloques a cero.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T154353Z_C04_validar.txt
+
