@@ -65,3 +65,34 @@ He leído la política de uso de IA de la asignatura.
 - **Qué hace:** Los scripts muestran la estimación inicial de 3 clientes frente a 56 reales, crean estadísticas extendidas para CIUDAD y COMUNIDAD y verifican que la nueva estimación se aproxima a 50 clientes.
 - **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T154705Z_C08_validar.txt
 
+
+## Entrada 7 — Caso C12: Estadísticas obsoletas
+
+- **Herramienta:** ChatGPT.
+- **Prompt:** Explica cómo diagnosticar estadísticas desactualizadas en Oracle y comprobar la mejora del plan de ejecución después de actualizarlas.
+- **Código recibido:** Comandos `caso C12 provocar`, `entender`, `diagnosticar`, `solucionar`, `validar` y `observar`, utilizando el kit del profesor.
+- **Dónde lo usé:** Parte E, caso C12.
+- **Propósito:** Identificar cómo afectan las estadísticas obsoletas al optimizador.
+- **Qué hace:** Los scripts provocan un cambio en los datos, comparan las estadísticas con la realidad y comprueban el resultado de actualizarlas. Las lecturas bajaron de 212241 a 5925.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T154945Z_C12_validar.txt
+
+## Entrada 8 — Caso C13: Estadísticas pendientes
+
+- **Herramienta:** ChatGPT.
+- **Prompt:** Ayúdame a comprender cómo probar y publicar estadísticas pendientes en Oracle y cómo restaurarlas o bloquearlas cuando sea necesario.
+- **Código recibido:** Comandos `caso C13 provocar`, `entender`, `diagnosticar`, `solucionar`, `validar` y `observar`.
+- **Dónde lo usé:** Parte E, caso C13.
+- **Propósito:** Comprender cómo modificar estadísticas sin alterar los planes de todas las sesiones antes de comprobarlas.
+- **Qué hace:** Los scripts preparan estadísticas pendientes, las prueban y publican. La validación confirma 185277 pedidos estimados y reales, histograma FREQUENCY y ninguna estadística pendiente.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T155025Z_C13_validar.txt
+
+## Entrada 9 — Caso C14: Índice invisible
+
+- **Herramienta:** ChatGPT.
+- **Prompt:** Explica cómo probar un índice invisible en Oracle antes de hacerlo visible y cómo comprobar su impacto en las lecturas lógicas.
+- **Código recibido:** Comandos `caso C14 provocar`, `entender`, `diagnosticar`, `solucionar`, `validar` y `observar`.
+- **Dónde lo usé:** Parte E, caso C14.
+- **Propósito:** Comprobar la mejora de una consulta utilizando un índice nuevo sin afectar inicialmente a otras sesiones.
+- **Qué hace:** Los scripts crean y prueban un índice invisible, lo publican y miden su utilización. Las lecturas bajaron de 5265 a 118 y el índice quedó VISIBLE y VALID.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T155041Z_C14_validar.txt
+
