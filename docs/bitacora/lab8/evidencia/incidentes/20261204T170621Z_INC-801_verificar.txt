@@ -1,0 +1,7 @@
+== EVIDENCIA alumno=E019 hora=2026-12-04T17:06:21Z origen=t8/INC-801_verificar
+== EVIDENCIA contenedor=7b927374e15a dbid=1509902213 arranque=2026-12-04T17:03:35 scn=7494423
+== INC-801 · verificar · alumno E019 · semilla 19
+OK    Incidente INC-801 roto para E019 (semilla 19) el 2026-12-04 17:05 · cuenta 119
+OK    sesiones esperando un bloqueo de fila (enq: TX) (0)
+OK    las tres transferencias de la cuenta 119 confirmadas (saldo 1000 + 15) (1015)
+OK    prevención: MAX_IDLE_BLOCKER_TIME = 5 minutos
