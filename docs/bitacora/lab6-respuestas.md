@@ -24,7 +24,7 @@ El parámetro `db_files` tenía **200** en memoria y no aparecía fijado expresa
 
 Para `db_files`, `RESET` era la vuelta atrás adecuada porque el parámetro **no estaba fijado expresamente** en el SPFILE inicial. Al eliminar el valor 250 pendiente, volvió a quedar `ISSPECIFIED=FALSE`, por lo que Oracle conservaría su comportamiento predeterminado; el valor efectivo de esta instancia era **200**. Para `processes` sería distinto: el PFILE contiene la línea **`*.processes=200`**. En ese caso, restaurar la configuración implica volver a fijar el valor **200**, no borrar una entrada expresamente configurada. Además, el intento de modificar `processes` desde la PDB produjo `ORA-65040` porque es una operación que corresponde al ámbito de la CDB.
 
-**Evidencia:** `docs/bitacora/lab6/evidencia/config/20261117T225026Z_02-init_desde_spfile.ora` (`*.processes=200`, sin entrada `db_files`) y `docs/bitacora/lab6/evidencia/script/20261117T225025Z_02-parametros.script.log`.
+**Evidencia:** `docs/bitacora/lab6/evidencia/config/20261117T225026Z_02-init_desde_spfile.txt` (`*.processes=200`, sin entrada `db_files`) y `docs/bitacora/lab6/evidencia/script/20261117T225025Z_02-parametros.script.log`.
 
 ## 5. Error al conectarse tras reiniciar sin SAVE STATE
 
