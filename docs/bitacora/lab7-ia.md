@@ -2,35 +2,24 @@ He leído la política de uso de IA de la asignatura.
 
 # Declaración de uso de IA · Lab 7 · E019
 
-<!--
-CÓMO SE RELLENA (léelo y borra este comentario si quieres; el script de evaluación lo ignora)
-- La PRIMERA línea es obligatoria y no se toca: «He leído la política de uso de IA de la asignatura.»
-- Copia este archivo como docs/bitacora/lab7-ia.md (junto a lab7-respuestas.md) y pon tu código en el título.
-  Cada laboratorio tiene el suyo: el del Lab 6 (lab6-ia.md) no se toca.
-- Si NO has usado IA: deja solo la línea «No he usado IA.» y borra la entrada de ejemplo.
-- Si la has usado: borra la línea «No he usado IA.» y escribe UNA entrada por cada uso, con los 7 campos.
-  Un campo vacío es una entrada incompleta (D3: −0,5 por entrada).
-- Preguntar a la IA como tutor o corregir la ortografía de un texto propio está permitido: decláralo también.
-  Si no copiaste código, escribe «no aplica» en «Código recibido» y en «Evidencia de ejecución» (no cuentan como vacíos).
-  Los demás campos son siempre obligatorios.
-- Una entrada con TODOS los campos vacíos (la de ejemplo sin tocar) no cuenta: se ignora.
-- El código copiado de una IA puntúa si lo EJECUTAS en tu contenedor, lo EXPLICAS con tus palabras,
-  dices para qué lo usaste y adjuntas aquí el código y el prompt LITERAL.
--->
 
-No he usado IA.
+## Entrada 1 — Preparación del Laboratorio 7
 
-## Entrada 1
-- **Herramienta:** 
-- **Prompt (literal, copiado tal cual):**
-```text
+- **Herramienta:** ChatGPT (OpenAI).
+- **Prompt:** Explica cómo preparar el entorno del Laboratorio 7 de Oracle 26ai, instalar el kit oficial y verificar los requisitos antes de comenzar los casos prácticos.
+- **Código recibido:** Comandos para instalar el kit, ejecutar `instalar.sh`, crear la copia `lab7-inicio` y preparar el banco con `caso --preparar`.
+- **Dónde lo usé:** Parte A, preparación del entorno.
+- **Propósito:** Organizar la instalación y verificar el funcionamiento de Oracle antes de realizar las pruebas.
+- **Qué hace:** Los comandos comprueban el contenedor, instalan los scripts del profesor, realizan una copia de seguridad y crean el banco de pruebas T6.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T152757Z_00_preparar.txt
 
-```
-- **Código recibido (el fragmento, o la ruta del archivo donde está):**
-```sql
+## Entrada 2 — Caso C01: Black Friday
 
-```
-- **Dónde lo usé (parte, script o pregunta):** 
-- **Propósito (para qué lo necesitaba):** 
-- **Qué hace (con mis palabras; línea a línea si es SQL corto):** 
-- **Evidencia de ejecución (archivo de docs/bitacora/lab7/evidencia con mi cabecera):** 
+- **Herramienta:** ChatGPT (OpenAI).
+- **Prompt:** Ayúdame a ejecutar las seis fases del caso C01 de rendimiento en Oracle, interpretar las métricas de concurrencia y comprobar si reducir el número de sesiones mejora la latencia.
+- **Código recibido:** Comandos `caso C01 provocar`, `caso C01 entender`, `caso C01 diagnosticar`, `caso C01 solucionar`, `caso C01 validar` y `caso C01 observar`.
+- **Dónde lo usé:** Parte B, caso C01.
+- **Propósito:** Seguir el procedimiento del profesor y comprobar los resultados de la optimización.
+- **Qué hace:** Los scripts generan cargas con distinto número de sesiones, miden el rendimiento, diagnostican las esperas por CPU y verifican la mejora al limitar el pool a dos sesiones.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T153728Z_C01_validar.txt
+
