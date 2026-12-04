@@ -5,7 +5,7 @@ He leído la política de uso de IA de la asignatura.
 
 ## Entrada 1 — Preparación del Laboratorio 7
 
-- **Herramienta:** ChatGPT (OpenAI).
+- **Herramienta:** ChatGPT.
 - **Prompt:** Explica cómo preparar el entorno del Laboratorio 7 de Oracle 26ai, instalar el kit oficial y verificar los requisitos antes de comenzar los casos prácticos.
 - **Código recibido:** Comandos para instalar el kit, ejecutar `instalar.sh`, crear la copia `lab7-inicio` y preparar el banco con `caso --preparar`.
 - **Dónde lo usé:** Parte A, preparación del entorno.
@@ -15,7 +15,7 @@ He leído la política de uso de IA de la asignatura.
 
 ## Entrada 2 — Caso C01: Black Friday
 
-- **Herramienta:** ChatGPT (OpenAI).
+- **Herramienta:** ChatGPT.
 - **Prompt:** Ayúdame a ejecutar las seis fases del caso C01 de rendimiento en Oracle, interpretar las métricas de concurrencia y comprobar si reducir el número de sesiones mejora la latencia.
 - **Código recibido:** Comandos `caso C01 provocar`, `caso C01 entender`, `caso C01 diagnosticar`, `caso C01 solucionar`, `caso C01 validar` y `caso C01 observar`.
 - **Dónde lo usé:** Parte B, caso C01.
@@ -26,7 +26,7 @@ He leído la política de uso de IA de la asignatura.
 
 ## Entrada 3 — Caso C03: Hard parse y variables de enlace
 
-- **Herramienta:** ChatGPT (OpenAI).
+- **Herramienta:** ChatGPT.
 - **Prompt:** Ayúdame a ejecutar y analizar el caso C03 de Oracle, comparando consultas con literales, variables de enlace y CURSOR_SHARING=FORCE, e interpretando los hard parses y tiempos de ejecución.
 - **Código recibido:** Comandos `caso C03 provocar`, `caso C03 entender`, `caso C03 diagnosticar`, `caso C03 solucionar`, `caso C03 validar` y `caso C03 observar`.
 - **Dónde lo usé:** Parte C, caso C03.
@@ -36,11 +36,32 @@ He leído la política de uso de IA de la asignatura.
 
 ## Entrada 4 — Caso C04: Optimización de ordenaciones
 
-- **Herramienta:** ChatGPT (OpenAI).
+- **Herramienta:** ChatGPT.
 - **Prompt:** Explícame cómo ejecutar el caso C04 de Oracle y analizar un informe que realiza ordenaciones en TEMP, identificando las restricciones de memoria y comprobando la mejora obtenida con un TOP-N.
 - **Código recibido:** Comandos `caso C04 provocar`, `caso C04 entender`, `caso C04 diagnosticar`, `caso C04 solucionar`, `caso C04 validar` y `caso C04 observar`.
 - **Dónde lo usé:** Parte C, caso C04.
 - **Propósito:** Comprender el uso de memoria PGA y TEMP, localizar la configuración que perjudicaba al informe y comprobar la mejora.
 - **Qué hace:** Los scripts generan un informe con ordenación, identifican el disparador que impone WORKAREA_SIZE_POLICY=MANUAL, aplican la solución y verifican el resultado. El tiempo bajó de 2.770 a 140 ms y las escrituras en TEMP de 5.456 bloques a cero.
 - **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T154353Z_C04_validar.txt
+
+
+## Entrada 5 — Caso C07: Plan de ejecución real
+
+- **Herramienta:** ChatGPT.
+- **Prompt:** Ayúdame a ejecutar y analizar el caso C07 de Oracle, comparando EXPLAIN PLAN con el plan real y comprobando cómo una conversión implícita afecta al uso de índices.
+- **Código recibido:** Comandos `caso C07 provocar`, `caso C07 entender`, `caso C07 diagnosticar`, `caso C07 solucionar`, `caso C07 validar` y `caso C07 observar`.
+- **Dónde lo usé:** Parte D, caso C07.
+- **Propósito:** Identificar por qué una consulta no utilizaba el índice y verificar la mejora obtenida al corregir el tipo de dato.
+- **Qué hace:** Los scripts comparan el plan previsto con el real, diagnostican la conversión implícita y verifican que la consulta optimizada utiliza el índice IX_T6_PED_CP. Las lecturas bajaron de 5227 a 95 y la latencia p95 de 98 a 9 ms.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T154647Z_C07_validar.txt
+
+## Entrada 6 — Caso C08: Estadísticas extendidas
+
+- **Herramienta:** ChatGPT.
+- **Prompt:** Explícame cómo ejecutar el caso C08 de Oracle, analizar las diferencias entre E-Rows y A-Rows y comprobar cómo las estadísticas extendidas mejoran la estimación de cardinalidad.
+- **Código recibido:** Comandos `caso C08 provocar`, `caso C08 entender`, `caso C08 diagnosticar`, `caso C08 solucionar`, `caso C08 validar` y `caso C08 observar`.
+- **Dónde lo usé:** Parte D, caso C08.
+- **Propósito:** Comprender los errores de estimación del optimizador cuando existen columnas relacionadas.
+- **Qué hace:** Los scripts muestran la estimación inicial de 3 clientes frente a 56 reales, crean estadísticas extendidas para CIUDAD y COMUNIDAD y verifican que la nueva estimación se aproxima a 50 clientes.
+- **Evidencia de ejecución:** docs/bitacora/lab7/evidencia/casos/20261204T154705Z_C08_validar.txt
 
